@@ -33,13 +33,13 @@ a{color:inherit}
 .top{background:var(--deep);color:#fff}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
 .top img{height:56px;width:auto;background:#fff;border-radius:10px;padding:5px 8px;margin:6px 0}
-.top nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;font-size:14px}
-@media(max-width:600px){.top nav{gap:12px;font-size:13px}.top img{height:44px}}
+.top nav{display:flex;gap:16px;overflow-x:auto;font-weight:700;font-size:14px;padding:6px 0}.top nav a{white-space:nowrap}
+@media(max-width:700px){.top .wrap{flex-direction:column;align-items:stretch;gap:0}.top img{height:44px;align-self:flex-start}.top nav{gap:14px;font-size:13px}}
 .top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1}
 </style>
 <header class="top"><div class="wrap">
   <img src="logo.png" alt="Colombia Telas SAS">
-  <nav><a href="#lista">La lista</a><a href="#compromisos">Compromisos</a><a href="#votar">¿Quién vota?</a><a href="#unase">Súmese</a></nav>
+  <nav><a href="jose-miguel.html">José Miguel</a><a href="la-lista.html">La lista</a><a href="compromisos.html">Compromisos</a><a href="como-votar.html">Cómo votar</a><a href="colombia-telas.html">Colombia Telas</a><a href="hecho-con-mets.html">Hecho con Mets</a></nav>
 </div></header>
 
 <style>
@@ -109,6 +109,7 @@ a{color:inherit}
   <h2>La lista crece: somos 9</h2>
   <p class="lead">Empresarios de la moda, la industria, la alimentación y los servicios que generan empleo formal en Bogotá. Cada renglón tiene un principal y un suplente.</p>
   <div class="rows" id="rows"></div>
+  <p style="margin:18px 0 0"><a href="la-lista.html"><b>Ver la lista completa →</b></a></p>
   <div class="missing"><p>Faltan usted y 6 más.</p><a class="btn y" id="b3" href="https://wa.me/573134431619">Quiero sumarme a la lista</a></div>
 </div></section>
 
@@ -175,6 +176,7 @@ a{color:inherit}
   <div>
     <h2>Somos lo que hacemos en Colombia</h2>
     <p>Colombia Telas SAS comercializa Soluciones Textiles Nacionales: tejidos de punto y tejidos planos, unicolor y estampados, hechos por manos colombianas. Lo que pedimos en la Junta lo practicamos todos los días: Colombiano Compra Colombiano.</p>
+    <p style="margin-top:14px"><a href="colombia-telas.html"><b>Conozca Colombia Telas →</b></a></p>
   </div>
 </div></section>
 
@@ -195,7 +197,7 @@ footer p{margin:0}
 </div></section>
 <footer><div class="wrap">
   <p>Lista «Hecho en Colombia» · Colombia Telas SAS · WhatsApp +57 313 443 1619 · infocoltelas@gmail.com</p>
-  <p>Página informativa de la lista. No es un sitio de la Cámara de Comercio de Bogotá.</p>
+  <p>Página informativa de la lista. No es un sitio de la Cámara de Comercio de Bogotá. · <a href="hecho-con-mets.html" style="color:#f5b301">Hecho con Mets</a></p>
 </div></footer>
 
 <script>
