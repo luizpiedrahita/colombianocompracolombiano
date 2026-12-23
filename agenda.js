@@ -26,5 +26,6 @@ m.querySelector('#ag-share').onclick=async()=>{const t='Conozca la lista «Hecho
 if(!/agendar\.html/.test(location.pathname)){const f=document.createElement('button');f.className='ag-f';f.type='button';f.innerHTML='📅 Agéndese: 4 de marzo';f.onclick=open;document.body.appendChild(f);}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me/573134431619"]');if(!a)return;a.target='_blank';a.rel='noopener';
   let ok=false;try{ok=localStorage.getItem('ag_ok')==='1'}catch(x){}if(!ok)setTimeout(open,700);});
+if(/^#qr/.test(location.hash)){const tag=' (vengo del QR '+(location.hash.includes('remision')?'de la remisión':'del almacén')+')';document.querySelectorAll('a[href*="wa.me/573134431619"]').forEach(a=>{if(a.href.includes('text='))a.href+=encodeURIComponent(tag);});}
 if(location.hash==='#agendar')open();
 })();
