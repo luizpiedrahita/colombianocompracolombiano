@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lista Hecho en Colombia//colombianocompracolombiano.co//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lista Hecho en Colombia
+X-WR-TIMEZONE:America/Bogota
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Bogota
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+TZNAME:-05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eleccion-2027-03-04@colombianocompracolombiano.co
+DTSTAMP:20261223T020000Z
+DTSTART;TZID=America/Bogota:20270304T080000
+DTEND;TZID=America/Bogota:20270304T160000
+SUMMARY:Elección Junta Directiva CCB: votar por la lista «Hecho en Colo
+ mbia»
+DESCRIPTION:Jueves 4 de marzo de 2027\, de 8:00 a. m. a 4:00 p. m. Vota e
+ l representante legal de la empresa afiliada. Cómo votar y sedes: https
+ ://colombianocompracolombiano.co/como-votar.html · Dudas por WhatsApp: 
+ +57 313 443 1619 (wa.me/573134431619)
+LOCATION:Sedes habilitadas en Bogotá — ver colombianocompracolombiano.
+ co/como-votar.html
+URL:https://colombianocompracolombiano.co/como-votar.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 3 días es la elección. Lista «Hecho en Colombia».
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana se vota. Lista «Hecho en Colombia».
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy se vota\, de 8:00 a. m. a 4:00 p. m.
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recordatorio-3dias-2027-03-01@colombianocompracolombiano.co
+DTSTAMP:20261223T020000Z
+DTSTART;TZID=America/Bogota:20270301T090000
+DTEND;TZID=America/Bogota:20270301T091500
+SUMMARY:En 3 días se vota: lista «Hecho en Colombia»
+DESCRIPTION:Jueves 4 de marzo de 2027\, de 8:00 a. m. a 4:00 p. m. Vota e
+ l representante legal de la empresa afiliada. Cómo votar y sedes: https
+ ://colombianocompracolombiano.co/como-votar.html · Dudas por WhatsApp: 
+ +57 313 443 1619 (wa.me/573134431619)
+LOCATION:Sedes habilitadas en Bogotá — ver colombianocompracolombiano.
+ co/como-votar.html
+URL:https://colombianocompracolombiano.co/como-votar.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 3 días se vota.
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recordatorio-manana-2027-03-03@colombianocompracolombiano.co
+DTSTAMP:20261223T020000Z
+DTSTART;TZID=America/Bogota:20270303T180000
+DTEND;TZID=America/Bogota:20270303T181500
+SUMMARY:Mañana se vota: lista «Hecho en Colombia»
+DESCRIPTION:Jueves 4 de marzo de 2027\, de 8:00 a. m. a 4:00 p. m. Vota e
+ l representante legal de la empresa afiliada. Cómo votar y sedes: https
+ ://colombianocompracolombiano.co/como-votar.html · Dudas por WhatsApp: 
+ +57 313 443 1619 (wa.me/573134431619)
+LOCATION:Sedes habilitadas en Bogotá — ver colombianocompracolombiano.
+ co/como-votar.html
+URL:https://colombianocompracolombiano.co/como-votar.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana se vota.
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
