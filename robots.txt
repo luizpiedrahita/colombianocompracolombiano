@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /nuevo.html
+
+Sitemap: https://colombianocompracolombiano.co/sitemap.xml
