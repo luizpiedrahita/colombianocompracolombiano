@@ -74,6 +74,15 @@ html,body{overflow-x:hidden;max-width:100%}
       <a class="btn y" id="b1" href="https://wa.me/573134431619">¿Mi empresa puede votar?</a>
       <a class="btn o" id="b2" href="https://wa.me/573134431619">Me comprometo con mi voto</a>
     </div>
+    <a class="metwa" id="bmet" href="https://wa.me/573134431619?text=Hola%2C%20quiero%20hablar%20con%20la%20lista%20Hecho%20en%20Colombia" target="_blank" rel="noopener"><img src="met-cuerpo.png" width="349" height="442" alt="Met de Meteor IA"><span class="metb">¡Hola! Le respondo por WhatsApp, de día y de noche.</span></a>
+<style>.metwa{display:inline-flex;align-items:flex-end;gap:12px;margin-top:22px;text-decoration:none;color:#0b1236}
+.metwa img{width:92px;height:auto;filter:drop-shadow(0 10px 14px #0006);transform-origin:50% 100%;animation:mhi 3.2s ease-in-out infinite}
+.metb{position:relative;background:#fff;border-radius:16px;padding:10px 14px;font-weight:800;font-size:15px;line-height:1.25;max-width:220px;margin-bottom:34px;box-shadow:0 8px 20px #0003}
+.metb::before{content:"";position:absolute;left:-9px;bottom:14px;border:9px solid transparent;border-right-color:#fff;border-left:0}
+.metwa:hover img{animation-duration:1.2s}
+@keyframes mhi{0%,100%{transform:rotate(-2deg) translateY(0) scale(1,1)}22%{transform:rotate(0) translateY(-12px) scale(.98,1.03)}45%{transform:rotate(2deg) translateY(0) scale(1.02,.98)}70%{transform:rotate(0) translateY(-6px) scale(.99,1.02)}}
+@media(prefers-reduced-motion:reduce){html:not(.mover) .metwa img{animation:none}}</style>
+<script>if(/[?&]mover/.test(location.search))document.documentElement.classList.add('mover')</script>
     <div class="count" id="count" aria-live="polite"></div>
     <p class="when">Jueves 4 de marzo de 2027 · de 8:00 a. m. a 4:00 p. m.</p>
   </div>
@@ -245,5 +254,6 @@ tick();setInterval(tick,30000);
 }
 </script>
 <script src="agenda.js?v=2" defer></script>
+<script src="efectos.js?v=3" defer></script>
 </body>
 </html>

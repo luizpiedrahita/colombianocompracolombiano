@@ -49,10 +49,10 @@
 
   const hero = document.querySelector('.hero, .head');
   if (hero) {
-    hero.style.position = 'relative';
+    hero.style.position = 'relative'; hero.style.overflow = 'hidden';
     const capa = document.createElement('div');
     capa.className = 'tela3d'; capa.setAttribute('aria-hidden', 'true');
-    capa.style.cssText = 'position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.55';
+    capa.style.cssText = 'position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.55;overflow:hidden';
     const velo = document.createElement('div');
     velo.style.cssText = 'position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,#0b1f8cf2 0%,#0b1f8cd9 38%,#0b1f8c66 70%,#0b1f8c33 100%)';
     hero.prepend(velo); hero.prepend(capa);
