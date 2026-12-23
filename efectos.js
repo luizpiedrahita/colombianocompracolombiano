@@ -1,7 +1,7 @@
 /* Efectos de la lista «Hecho en Colombia»: tela 3D en la portada, aparición al bajar y tarjetas que se inclinan.
    Inspiración: tejidos geométricos colombianos (trenza de caña flecha y kanaas wayuu), en los colores de la lista. Sin bandera. */
 (() => {
-  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]mover/.test(location.search);
   const debil = (navigator.deviceMemory && navigator.deviceMemory < 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 3);
 
   // ---------- Tela: dibujo del tejido en un lienzo ----------
