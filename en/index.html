@@ -250,11 +250,11 @@ const msg={
 for(const k in msg){const a=document.getElementById(k);if(a)a.href=W+encodeURIComponent(msg[k]);}
 
 const rows=[
-  ['From fabric to uniform, what is made in Colombia dresses us.',['f1.jpg','José Miguel Piedrahita Rivera','Colombia Telas SAS'],['f2.jpg','Antonio Puentes','Grupo Quiromar SAS']],
-  ['Colombian fashion with identity, ready to compete worldwide.',['f3.jpg','Martha Liliana Paloma',"Paloma Men's Shirts"],['f4.jpg','Héctor Sáenz','Carlos Nieto y Cía SAS']],
-  ['From raw materials to the table, industry that creates jobs.',['f5.jpg','Germán Párraga','PMP S.A.'],['f6.jpg','Adriana Montaño','Artepan SAS']],
-  ['More formal businesses, more jobs for Bogotá.',['f7.jpg','Carlos Siabatto','Seletti SAS'],null],
-  ['Creativity and services that drive what is ours.',['f8.jpg','Dora Forero','Naser Publicidad'],['f9.jpg','José Rogelio Torres Díaz','Tori Explorer']]];
+  ['From fabric to uniform, what is made in Colombia dresses us.',['../f1.jpg','José Miguel Piedrahita Rivera','Colombia Telas SAS'],['../f2.jpg','Antonio Puentes','Grupo Quiromar SAS']],
+  ['Colombian fashion with identity, ready to compete worldwide.',['../f3.jpg','Martha Liliana Paloma',"Paloma Men's Shirts"],['../f4.jpg','Héctor Sáenz','Carlos Nieto y Cía SAS']],
+  ['From raw materials to the table, industry that creates jobs.',['../f5.jpg','Germán Párraga','PMP S.A.'],['../f6.jpg','Adriana Montaño','Artepan SAS']],
+  ['More formal businesses, more jobs for Bogotá.',['../f7.jpg','Carlos Siabatto','Seletti SAS'],null],
+  ['Creativity and services that drive what is ours.',['../f8.jpg','Dora Forero','Naser Publicidad'],['../f9.jpg','José Rogelio Torres Díaz','Tori Explorer']]];
 const person=(x,r)=>x?`<div class="p"><img src="${x[0]}" alt="${x[1]}" loading="lazy"><div><small>${r}</small><b>${x[1]}</b><span>${x[2]}</span><i class="lg"><img src="${x[0].replace('f','l').replace('.jpg','.png')}" alt="${x[2]} logo" loading="lazy"></i></div></div>`
   :`<div class="p"><div class="q">?</div><div><small>${r}</small><b>You?</b><span>This seat is waiting for you</span></div></div>`;
 document.getElementById('rows').innerHTML=rows.map((r,i)=>`<div class="row"><div class="rn">Seat ${i+1}<i>${r[0]}</i></div>${person(r[1],'Principal')}${person(r[2],'Substitute')}</div>`).join('');
