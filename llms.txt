@@ -24,3 +24,6 @@
 - [Agéndese](https://colombianocompracolombiano.co/agendar.html): guardar la elección en el calendario con recordatorios.
 - [Colombia Telas](https://colombianocompracolombiano.co/colombia-telas.html): la empresa que encabeza la lista.
 - [Hecho con Mets](https://colombianocompracolombiano.co/hecho-con-mets.html): la atención por WhatsApp con agentes de Meteor IA.
+
+## English
+British English version of the site: https://colombianocompracolombiano.co/en/ (Hecho en Colombia list for the Bogotá Chamber of Commerce Board, election 4 March 2027; Colombia Telas SAS, Colombian fabrics).
