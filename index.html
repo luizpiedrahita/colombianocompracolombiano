@@ -51,6 +51,7 @@ a{color:inherit}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Colombiano Compra Colombiano — Lista «Hecho en Colombia»", "url": "https://colombianocompracolombiano.co/", "inLanguage": "es-CO"}, {"@context": "https://schema.org", "@type": "Organization", "name": "Lista «Hecho en Colombia»", "alternateName": "Colombiano Compra Colombiano", "url": "https://colombianocompracolombiano.co/", "logo": "https://colombianocompracolombiano.co/logo.png", "description": "Lista del Sistema Moda Colombiano, con alianzas intersectoriales, a la Junta Directiva 2027–2030 de la Cámara de Comercio de Bogotá, encabezada por José Miguel Piedrahita Rivera de Colombia Telas SAS. Elección: jueves 4 de marzo de 2027, de 8:00 a. m. a 4:00 p. m. Página informativa de la lista; no es un sitio de la Cámara de Comercio de Bogotá.", "email": "infocoltelas@gmail.com", "contactPoint": {"@type": "ContactPoint", "telephone": "+57 313 443 1619", "contactType": "WhatsApp", "availableLanguage": "es"}, "member": {"@type": "Person", "name": "José Miguel Piedrahita Rivera", "jobTitle": "Encabeza la lista", "worksFor": {"@type": "Organization", "name": "Colombia Telas SAS"}}}]</script>
 <link rel="alternate" hreflang="es-CO" href="https://colombianocompracolombiano.co/"><link rel="alternate" hreflang="en-GB" href="https://colombianocompracolombiano.co/en/">
+<style>.pl{text-decoration:none;color:inherit;position:relative;border-radius:16px;padding:6px 10px 6px 6px;margin:-6px -10px -6px -6px;transition:background .25s,transform .25s;cursor:pointer}.pl:hover{background:rgba(11,31,140,.06);transform:translateY(-2px)}.pl img:first-child{transition:transform .35s}.pl:hover img:first-child{transform:scale(1.05)}.ver{position:absolute;right:10px;top:8px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.02em;color:var(--blue);background:rgba(11,31,140,.08);border-radius:999px;padding:3px 9px;opacity:.55;transition:opacity .25s}.pl:hover .ver,.pl:focus-visible .ver{opacity:1}@media(hover:none){.ver{opacity:.75}}.jmlink{display:block;position:relative;cursor:pointer}.jmlink .ver{top:auto;bottom:12px;right:12px;background:rgba(255,255,255,.85)}</style>
 </head>
 <body>
 
@@ -65,7 +66,7 @@ html,body{overflow-x:hidden;max-width:100%}
 </style>
 <header class="top"><div class="wrap">
   <img src="logo.png" alt="Colombia Telas SAS">
-  <nav><a href="jose-miguel.html">José Miguel</a><a href="la-lista.html">La lista</a><a href="compromisos.html">Compromisos</a><a href="como-votar.html">Cómo votar</a><a href="colombia-telas.html">Colombia Telas</a><a href="hecho-con-mets.html">Hecho con Mets</a><a href="agendar.html">📅 Agéndese</a><a href="en/index.html" hreflang="en-GB" lang="en-GB">🇬🇧 English</a></nav>
+  <nav><a href="la-lista.html">La lista</a><a href="compromisos.html">Compromisos</a><a href="como-votar.html">Cómo votar</a><a href="http://colombiatelas.co/">Colombia Telas</a><a href="hecho-con-mets.html">Hecho con Mets</a><a href="agendar.html">📅 Agéndese</a><a href="en/index.html" hreflang="en-GB" lang="en-GB">🇬🇧 English</a></nav>
 </div></header>
 
 <style>
@@ -117,7 +118,7 @@ html,body{overflow-x:hidden;max-width:100%}
     <p class="when">Jueves 4 de marzo de 2027 · de 8:00 a. m. a 4:00 p. m.</p>
   </div>
   <figure class="photo">
-    <img src="jm.jpg" alt="José Miguel Piedrahita Rivera">
+    <a class="jmlink" href="jose-miguel.html"><img src="jm.jpg" alt="José Miguel Piedrahita Rivera"><em class="ver">Ver perfil ↗</em></a>
     <figcaption class="tag"><b>José Miguel Piedrahita Rivera</b><span>Encabeza la lista · Colombia Telas SAS</span></figcaption>
   </figure>
 </div></section>
@@ -221,7 +222,7 @@ html,body{overflow-x:hidden;max-width:100%}
   <div>
     <h2>Somos lo que hacemos en Colombia</h2>
     <p>Colombia Telas SAS comercializa Soluciones Textiles Nacionales: tejidos de punto y tejidos planos, unicolor y estampados, hechos por manos colombianas. Lo que pedimos en la Junta lo practicamos todos los días: Colombiano Compra Colombiano.</p>
-    <p style="margin-top:14px"><a href="colombia-telas.html"><b>Conozca Colombia Telas →</b></a></p>
+    <p style="margin-top:14px"><a href="http://colombiatelas.co/"><b>Conozca Colombia Telas →</b></a></p>
   </div>
 </div></section>
 
@@ -263,7 +264,7 @@ const rows=[
   ['De la materia prima a la mesa, industria que genera empleo.',['f5.jpg','Germán Párraga','PMP S.A.'],['f6.jpg','Adriana Montaño','Artepan SAS']],
   ['Más empresa formal, más empleo para Bogotá.',['f7.jpg','Carlos Siabatto','Seletti SAS'],null],
   ['Creatividad y servicios que impulsan lo nuestro.',['f8.jpg','Dora Forero','Naser Publicidad'],['f9.jpg','José Rogelio Torres Díaz','Tori Explorer']]];
-const person=(x,r)=>x?`<div class="p"><img src="${x[0]}" alt="${x[1]}" loading="lazy"><div><small>${r}</small><b>${x[1]}</b><span>${x[2]}</span><i class="lg"><img src="${x[0].replace('f','l').replace('.jpg','.png')}" alt="Logo de ${x[2]}" loading="lazy"></i></div></div>`
+const SLUG={"f1.jpg": "jose-miguel.html", "f2.jpg": "antonio-puentes.html", "f3.jpg": "martha-liliana-paloma.html", "f4.jpg": "hector-saenz.html", "f5.jpg": "german-parraga.html", "f6.jpg": "adriana-montano.html", "f7.jpg": "carlos-siabatto.html", "f8.jpg": "dora-forero.html", "f9.jpg": "jose-rogelio-torres.html"};const person=(x,r)=>x?`<a class="p pl" href="${SLUG[x[0].split("/").pop()]}" aria-label="${x[1]}"><em class="ver">Ver perfil ↗</em><img src="${x[0]}" alt="${x[1]}" loading="lazy"><div><small>${r}</small><b>${x[1]}</b><span>${x[2]}</span><i class="lg"><img src="${x[0].replace('f','l').replace('.jpg','.png')}" alt="Logo de ${x[2]}" loading="lazy"></i></div></a>`
   :`<div class="p"><div class="q">?</div><div><small>${r}</small><b>¿Usted?</b><span>Este renglón lo espera</span></div></div>`;
 document.getElementById('rows').innerHTML=rows.map((r,i)=>`<div class="row"><div class="rn">Renglón ${i+1}<i>${r[0]}</i></div>${person(r[1],'Principal')}${person(r[2],'Suplente')}</div>`).join('');
 
