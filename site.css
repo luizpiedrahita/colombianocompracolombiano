@@ -47,3 +47,4 @@ footer p{margin:0}footer a{color:var(--gold)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .top .brand img{height:44px;width:auto;padding:6px 12px}@media(max-width:480px){.top .brand img{height:38px}}
+.top nav a.nav-cta{background:var(--gold);color:#0b1236;opacity:1;border-radius:999px;padding:4px 12px}.top nav a.nav-cta:hover{color:#0b1236;filter:brightness(1.05)}

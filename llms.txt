@@ -22,7 +22,7 @@
 - [Compromisos](https://colombianocompracolombiano.co/compromisos.html): las cuatro propuestas.
 - [Cómo votar](https://colombianocompracolombiano.co/como-votar.html): requisitos, fechas, sedes y preguntas frecuentes.
 - [Agéndese](https://colombianocompracolombiano.co/agendar.html): guardar la elección en el calendario con recordatorios.
-- [Colombia Telas](http://colombiatelas.co/): la empresa de José Miguel, que encabeza la lista (sitio propio).
+- [Colombia Telas](https://colombiatelas.co/): la empresa de José Miguel, que encabeza la lista (sitio propio).
 - [Hecho con Mets](https://colombianocompracolombiano.co/hecho-con-mets.html): la atención por WhatsApp con agentes de Meteor IA.
 
 ## English
