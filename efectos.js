@@ -161,3 +161,5 @@
     document.addEventListener('pointerout', e => { const el = e.target.closest(sel); if (el && !el.contains(e.relatedTarget)) el.style.transform = ''; });
   }
 })();
+/* Chat web de Electo: un solo archivo para todas las páginas. */
+(()=>{const s=document.createElement('script');s.src='/chat.js?v=1';s.async=true;document.head.appendChild(s)})();
